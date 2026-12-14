@@ -1,0 +1,8 @@
+"Variable","Lower_Fence","Upper_Fence","IQR_Outliers","Percent_Flagged","Z_Score"
+"Life Ladder",2.129,8.737,0,0,0
+"Log GDP per capita",5.57,13.104,0,0,0
+"Social support",0.494,1.155,32,1.8,17
+"Healthy life expectancy at birth",42.51,84.35,10,0.6,3
+"Freedom to make life choices",0.332,1.165,7,0.4,6
+"Generosity",-0.411,0.389,35,2,15
+"Perceptions of corruption",0.425,1.142,152,8.7,31

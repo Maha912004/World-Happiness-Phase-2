@@ -1,0 +1,50 @@
+Variable1,Variable2,Correlation
+Life Ladder,Life Ladder,1
+Log GDP per capita,Life Ladder,0.8402289746760354
+Social support,Life Ladder,0.7963894759623897
+Healthy life expectancy at birth,Life Ladder,0.8098085451023755
+Freedom to make life choices,Life Ladder,0.5923891648743705
+Generosity,Life Ladder,0.21434252222590225
+Perceptions of corruption,Life Ladder,-0.46448123622594706
+Life Ladder,Log GDP per capita,0.8402289746760354
+Log GDP per capita,Log GDP per capita,1
+Social support,Log GDP per capita,0.7719719472272912
+Healthy life expectancy at birth,Log GDP per capita,0.855630439400754
+Freedom to make life choices,Log GDP per capita,0.4100981709452425
+Generosity,Log GDP per capita,0.0014385603049601047
+Perceptions of corruption,Log GDP per capita,-0.3732299006134169
+Life Ladder,Social support,0.7963894759623897
+Log GDP per capita,Social support,0.7719719472272912
+Social support,Social support,1
+Healthy life expectancy at birth,Social support,0.6886853974271396
+Freedom to make life choices,Social support,0.484775893040568
+Generosity,Social support,0.07873621798487049
+Perceptions of corruption,Social support,-0.2656303336768
+Life Ladder,Healthy life expectancy at birth,0.8098085451023755
+Log GDP per capita,Healthy life expectancy at birth,0.855630439400754
+Social support,Healthy life expectancy at birth,0.6886853974271396
+Healthy life expectancy at birth,Healthy life expectancy at birth,1
+Freedom to make life choices,Healthy life expectancy at birth,0.41750389232773066
+Generosity,Healthy life expectancy at birth,0.04360854618307075
+Perceptions of corruption,Healthy life expectancy at birth,-0.3242809499369646
+Life Ladder,Freedom to make life choices,0.5923891648743705
+Log GDP per capita,Freedom to make life choices,0.4100981709452425
+Social support,Freedom to make life choices,0.484775893040568
+Healthy life expectancy at birth,Freedom to make life choices,0.41750389232773066
+Freedom to make life choices,Freedom to make life choices,1
+Generosity,Freedom to make life choices,0.40586452923341804
+Perceptions of corruption,Freedom to make life choices,-0.4944680114072376
+Life Ladder,Generosity,0.21434252222590225
+Log GDP per capita,Generosity,0.0014385603049601047
+Social support,Generosity,0.07873621798487049
+Healthy life expectancy at birth,Generosity,0.04360854618307075
+Freedom to make life choices,Generosity,0.40586452923341804
+Generosity,Generosity,1
+Perceptions of corruption,Generosity,-0.3547393816407436
+Life Ladder,Perceptions of corruption,-0.46448123622594706
+Log GDP per capita,Perceptions of corruption,-0.3732299006134169
+Social support,Perceptions of corruption,-0.2656303336768
+Healthy life expectancy at birth,Perceptions of corruption,-0.3242809499369646
+Freedom to make life choices,Perceptions of corruption,-0.4944680114072376
+Generosity,Perceptions of corruption,-0.3547393816407436
+Perceptions of corruption,Perceptions of corruption,1

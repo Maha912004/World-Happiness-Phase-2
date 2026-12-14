@@ -1,0 +1,636 @@
+
+
+==================== Running 01_Phase1_Preprocessing.R ====================
+'data.frame':	1949 obs. of  11 variables:
+ $ Country name                    : chr  "Afghanistan" "Afghanistan" "Afghanistan" "Afghanistan" ...
+ $ year                            : int  2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 ...
+ $ Life Ladder                     : num  3.72 4.4 4.76 3.83 3.78 ...
+ $ Log GDP per capita              : num  7.37 7.54 7.65 7.62 7.71 ...
+ $ Social support                  : num  0.451 0.552 0.539 0.521 0.521 0.484 0.526 0.529 0.559 0.491 ...
+ $ Healthy life expectancy at birth: num  50.8 51.2 51.6 51.9 52.2 ...
+ $ Freedom to make life choices    : num  0.718 0.679 0.6 0.496 0.531 0.578 0.509 0.389 0.523 0.427 ...
+ $ Generosity                      : num  0.168 0.19 0.121 0.162 0.236 0.061 0.104 0.08 0.042 -0.121 ...
+ $ Perceptions of corruption       : num  0.882 0.85 0.707 0.731 0.776 0.823 0.871 0.881 0.793 0.954 ...
+ $ Positive affect                 : num  0.518 0.584 0.618 0.611 0.71 0.621 0.532 0.554 0.565 0.496 ...
+ $ Negative affect                 : num  0.258 0.237 0.275 0.267 0.268 0.273 0.375 0.339 0.348 0.371 ...
+                         Variable Missing Percentage
+                     Country name       0       0.00
+                             year       0       0.00
+                      Life Ladder       0       0.00
+               Log GDP per capita      36       1.85
+                   Social support      13       0.67
+ Healthy life expectancy at birth      55       2.82
+     Freedom to make life choices      32       1.64
+                       Generosity      89       4.57
+        Perceptions of corruption     110       5.64
+                  Positive affect      22       1.13
+                  Negative affect      16       0.82
+   Year Missing_Cells
+1  2005            30
+2  2006            19
+3  2007             8
+4  2008             9
+5  2009            11
+6  2010            16
+7  2011            18
+8  2012            28
+9  2013            17
+10 2014            34
+11 2015            25
+12 2016            25
+13 2017            19
+14 2018            25
+15 2019            27
+16 2020            24
+
+Variable: Log GDP per capita 
+[1] "Cuba"              "North Cyprus"      "Somalia"          
+[4] "Somaliland region" "South Sudan"      
+
+Variable: Social support 
+[1] "Oman"
+
+Variable: Healthy life expectancy at birth 
+[1] "Hong Kong S.A.R. of China" "Kosovo"                   
+[3] "North Cyprus"              "Somaliland region"        
+
+Variable: Freedom to make life choices 
+character(0)
+
+Variable: Generosity 
+[1] "Cuba"              "North Cyprus"      "Somalia"          
+[4] "Somaliland region" "South Sudan"      
+
+Variable: Perceptions of corruption 
+[1] "China"        "Cuba"         "Maldives"     "Oman"         "Turkmenistan"
+Log GDP per capita - Structurally missing cells: 19 
+Social support - Structurally missing cells: 1 
+Healthy life expectancy at birth - Structurally missing cells: 36 
+Freedom to make life choices - Structurally missing cells: 0 
+Generosity - Structurally missing cells: 19 
+Perceptions of corruption - Structurally missing cells: 28 
+                         Variable Before After Filled
+               Log GDP per capita     36    36      0
+                   Social support     13     5      8
+ Healthy life expectancy at birth     55    55      0
+     Freedom to make life choices     32    12     20
+                       Generosity     89    70     19
+        Perceptions of corruption    110    96     14
+Rows before: 1949 
+Rows after: 1744 
+Rows removed: 205 
+                         Variable Outliers
+                      Life Ladder        0
+               Log GDP per capita        0
+                   Social support       32
+ Healthy life expectancy at birth       10
+     Freedom to make life choices        7
+                       Generosity       35
+        Perceptions of corruption      152
+                         Variable Lower_Fence Upper_Fence IQR_Outliers
+                      Life Ladder       2.129       8.737            0
+               Log GDP per capita       5.570      13.104            0
+                   Social support       0.494       1.155           32
+ Healthy life expectancy at birth      42.510      84.350           10
+     Freedom to make life choices       0.332       1.165            7
+                       Generosity      -0.411       0.389           35
+        Perceptions of corruption       0.425       1.142          152
+ Percent_Flagged Z_Score
+             0.0       0
+             0.0       0
+             1.8      17
+             0.6       3
+             0.4       6
+             2.0      15
+             8.7      31
+                           Measure Before After
+                Total observations   1949  1744
+ Missing values in main predictors    335     0
+             Complete observations   1712  1744
+               Number of countries    166   155
+                        Predictor    Mean     SD
+               Log GDP per capita  9.3212 1.1562
+                   Social support  0.8119 0.1172
+ Healthy life expectancy at birth 63.2525 7.5933
+     Freedom to make life choices  0.7402 0.1423
+                       Generosity -0.0024 0.1557
+        Perceptions of corruption  0.7496 0.1853
+                         Variable           N Missing            Mean
+                      Life Ladder 1949 / 1744   0 / 0   5.467 / 5.447
+               Log GDP per capita 1913 / 1744  36 / 0   9.368 / 9.321
+                   Social support 1936 / 1744  13 / 0   0.813 / 0.812
+ Healthy life expectancy at birth 1894 / 1744  55 / 0 63.359 / 63.253
+     Freedom to make life choices 1917 / 1744  32 / 0    0.743 / 0.74
+                       Generosity 1860 / 1744  89 / 0      0 / -0.002
+        Perceptions of corruption 1839 / 1744 110 / 0    0.747 / 0.75
+            SD             Min             Max          Skew
+ 1.116 / 1.134   2.375 / 2.375   8.019 / 7.971    0.07 / 0.1
+ 1.154 / 1.156   6.635 / 6.635 11.648 / 11.648 -0.31 / -0.29
+ 0.118 / 0.117    0.29 / 0.494   0.987 / 0.987 -1.11 / -0.88
+  7.51 / 7.593    32.3 / 42.51     77.1 / 77.1 -0.74 / -0.66
+ 0.142 / 0.142   0.258 / 0.332   0.985 / 0.985 -0.62 / -0.58
+ 0.162 / 0.156 -0.335 / -0.335   0.698 / 0.389   0.81 / 0.56
+ 0.187 / 0.185   0.035 / 0.035   0.983 / 0.983 -1.49 / -1.55
+
+--- PHASE 1 SUMMARY ---
+Original observations: 1949 
+Final observations: 1744 
+Original countries: 166 
+Final countries: 155 
+Interpolated predictor cells: 61 
+Remaining missing predictor cells: 0 
+Winsorised values: 84 
+Flagged corruption outliers: 152 
+Outputs saved in: /tmp/ztest2/World_Happiness_Phase2_Code/output 
+
+
+==================== Running 02_Phase2_EDA.R ====================
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.4.4     ✔ tibble    3.2.1
+✔ lubridate 1.9.3     ✔ tidyr     1.3.1
+✔ purrr     1.0.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+
+REGION MERGING SUMMARY
+Total observations: 1744 
+Countries: 155 
+Observations without Region: 46 
+Countries without Region: 12 
+
+COUNTRY-LEVEL DATASET SUMMARY
+Total countries: 155 
+ Country name          Region          Number_of_Years  Life Ladder   
+ Length:155         Length:155         Min.   : 1.00   Min.   :3.515  
+ Class :character   Class :character   1st Qu.: 9.00   1st Qu.:4.496  
+ Mode  :character   Mode  :character   Median :13.00   Median :5.312  
+                                       Mean   :11.25   Mean   :5.405  
+                                       3rd Qu.:14.00   3rd Qu.:6.234  
+                                       Max.   :15.00   Max.   :7.656  
+ Log GDP per capita Social support   Healthy life expectancy at birth
+ Min.   : 6.722     Min.   :0.5020   Min.   :43.68                   
+ 1st Qu.: 8.353     1st Qu.:0.7422   1st Qu.:56.89                   
+ Median : 9.341     Median :0.8182   Median :64.47                   
+ Mean   : 9.282     Mean   :0.8062   Mean   :62.61                   
+ 3rd Qu.:10.254     3rd Qu.:0.9010   3rd Qu.:67.82                   
+ Max.   :11.607     Max.   :0.9775   Max.   :75.50                   
+ Freedom to make life choices   Generosity        Perceptions of corruption
+ Min.   :0.4238               Min.   :-0.281077   Min.   :0.09783          
+ 1st Qu.:0.6511               1st Qu.:-0.096659   1st Qu.:0.69968          
+ Median :0.7448               Median :-0.017000   Median :0.79407          
+ Mean   :0.7352               Mean   : 0.001478   Mean   :0.74084          
+ 3rd Qu.:0.8261               3rd Qu.: 0.082750   3rd Qu.:0.84661          
+ Max.   :0.9544               Max.   : 0.389000   Max.   :0.95292          
+
+TABLE I: COUNTRY-LEVEL DESCRIPTIVE STATISTICS (N = 155)
+# A tibble: 8 × 7
+  Variable                            Mean    SD     Min Median    Max Skewness
+  <chr>                              <dbl> <dbl>   <dbl>  <dbl>  <dbl>    <dbl>
+1 Number_of_Years                  11.3    3.91   1      13     15        NA   
+2 Life Ladder                       5.41   1.08   3.52    5.31   7.66      0.29
+3 Log GDP per capita                9.28   1.19   6.72    9.34  11.6      -0.22
+4 Social support                    0.806  0.111  0.502   0.818  0.978    -0.81
+5 Healthy life expectancy at birth 62.6    7.54  43.7    64.5   75.5      -0.48
+6 Freedom to make life choices      0.735  0.126  0.424   0.745  0.954    -0.33
+7 Generosity                        0.0015 0.139 -0.281  -0.017  0.389     0.59
+8 Perceptions of corruption         0.741  0.178  0.0978  0.794  0.953    -1.67
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+
+Correlations with Life Ladder (country level):
+                     Life Ladder               Log GDP per capita 
+                            1.00                             0.84 
+                  Social support Healthy life expectancy at birth 
+                            0.80                             0.81 
+    Freedom to make life choices                       Generosity 
+                            0.59                             0.21 
+       Perceptions of corruption 
+                           -0.46 
+
+====================================
+ROLE 1 ANALYSIS COMPLETED
+====================================
+Country-year observations: 1744 
+Countries in country-level dataset: 155 
+Missing regional observations: 46 
+
+Files exported to output/phase2_eda :
+1. world_happiness_with_region.csv
+2. country_level_dataset.csv
+3. Table_I_Descriptive_Statistics.csv
+4. Figure_1_Histograms.png
+5. Figure_2_Boxplots.png
+6. Figure_3_Scatterplots.png
+7. Figure_4_Correlation_Heatmap.png
+8. Figure_5_Happiness_Trend.png
+9. Supplementary_Regional_Comparison.png
+10. correlation_results.csv
+11. happiness_trend_results.csv
+12. regional_summary.csv
+
+Role 1 analysis finished.
+
+
+==================== Running 03_Phase2_Inference.R ====================
+Rows loaded: 1744 (expected 1744)
+
+Population (sample) mean: 0.7496 | SD: 0.1853 | Skew of raw data: -1.547 
+ Sample_Size Mean_of_Means Simulated_SE Theoretical_SE Skew_of_Means
+           5        0.7505       0.0823         0.0828        -0.643
+          30        0.7488       0.0341         0.0338        -0.309
+         100        0.7495       0.0185         0.0185        -0.113
+SE of the mean at n = 1744 : 0.00444 
+           Variable    n   Mean     SD      SE t_critical CI_Lower CI_Upper
+        Life Ladder 1744 5.4474 1.1342 0.02716     1.9613   5.3942   5.5007
+ Log GDP per capita 1744 9.3212 1.1562 0.02769     1.9613   9.2669   9.3755
+     Social support 1744 0.8119 0.1172 0.00281     1.9613   0.8064   0.8174
+ ttest_Lower ttest_Upper Boot_Lower Boot_Upper Margin_of_Err
+      5.3942      5.5007     5.3911     5.5006        0.0533
+      9.2669      9.3755     9.2684     9.3765        0.0543
+      0.8064      0.8174     0.8066     0.8172        0.0055
+
+Life Ladder 95% CI using country means (n = 155 ): 5.2347 to 5.576 
+
+===== TEST 1: Welch t-test =====
+Median Log GDP per capita (split point): 9.45 
+
+ Lower income Higher income 
+          871           873 
+          Group      x.mean        x.sd         x.n
+1  Lower income   4.7054925   0.7836402 871.0000000
+2 Higher income   6.1876529   0.9275004 873.0000000
+
+	F test to compare two variances
+
+data:  happy[["Life Ladder"]] by happy$Income_Group
+F = 0.71385, num df = 870, denom df = 872, p-value = 7.024e-07
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+ 0.6250084 0.8153216
+sample estimates:
+ratio of variances 
+         0.7138471 
+
+
+	Welch Two Sample t-test
+
+data:  happy[["Life Ladder"]] by happy$Income_Group
+t = -36.049, df = 1696, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group Lower income and group Higher income is not equal to 0
+95 percent confidence interval:
+ -1.562802 -1.401519
+sample estimates:
+ mean in group Lower income mean in group Higher income 
+                   4.705493                    6.187653 
+
+Cohen's d: 1.726 
+
+Robustness (country means, n = 155 ): t = 11.36 , df = 144 , p = < .001 
+
+===== TEST 2: One-way ANOVA =====
+
+2005-2010 2011-2015 2016-2020 
+      501       646       597 
+     Period     x.mean       x.sd        x.n
+1 2005-2010   5.422950   1.114247 501.000000
+2 2011-2015   5.378827   1.156765 646.000000
+3 2016-2020   5.542186   1.121522 597.000000
+
+	Bartlett test of homogeneity of variances
+
+data:  happy[["Life Ladder"]] by happy$Period
+Bartlett's K-squared = 0.96078, df = 2, p-value = 0.6185
+
+               Df Sum Sq Mean Sq F value Pr(>F)  
+happy$Period    2    8.7   4.350   3.391 0.0339 *
+Residuals    1741 2233.5   1.283                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+	One-way analysis of means (not assuming equal variances)
+
+data:  happy[["Life Ladder"]] and happy$Period
+F = 3.3844, num df = 2.0, denom df = 1136.2, p-value = 0.03424
+
+Eta-squared: 0.0039 
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = happy[["Life Ladder"]] ~ happy$Period)
+
+$`happy$Period`
+                           diff         lwr       upr     p adj
+2011-2015-2005-2010 -0.04412347 -0.20229024 0.1140433 0.7899067
+2016-2020-2005-2010  0.11923583 -0.04174116 0.2802128 0.1915552
+2016-2020-2011-2015  0.16335930  0.01252477 0.3141938 0.0299908
+
+
+===== TEST 3: Chi-square test =====
+              Happiness
+Social_Support Low High
+          Low  695  177
+          High 177  695
+
+	Pearson's Chi-squared test
+
+data:  cont_table
+X-squared = 615.42, df = 1, p-value < 2.2e-16
+
+Expected counts:
+              Happiness
+Social_Support Low High
+          Low  436  436
+          High 436  436
+Cramer's V: 0.594 
+
+===== SUMMARY OF HYPOTHESIS TESTS =====
+                            Test
+        Welch independent t-test
+                   One-way ANOVA
+ Chi-square test of independence
+                                                                   H0
+ Mean Life Ladder is equal for higher- and lower-income country-years
+  Mean Life Ladder is equal across 2005-2010, 2011-2015 and 2016-2020
+             Happiness level and social support level are independent
+                                                      Ha    Statistic      df
+          Mean Life Ladder differs between income groups  t = -36.049    1696
+                        At least one period mean differs    F = 3.391 2, 1741
+ Happiness level and social support level are associated X2 = 615.422       1
+ p_value   Effect_Size  Decision
+  < .001     d = 1.726 Reject H0
+   0.034 eta2 = 0.0039 Reject H0
+  < .001     V = 0.594 Reject H0
+
+All outputs saved in: /tmp/ztest2/World_Happiness_Phase2_Code/output/phase2_inference 
+
+
+==================== Running 04_Phase2_MLR.R ====================
+Loading required package: carData
+
+Attaching package: ‘car’
+
+The following object is masked from ‘package:dplyr’:
+
+    recode
+
+The following object is masked from ‘package:purrr’:
+
+    some
+
+[1] 155   8
+Training: 124 Testing: 31 
+                   R2 Adjusted_R2      AIC Max_VIF CV_RMSE
+Full_Model     0.8323      0.8237 170.3102  5.5018  0.4934
+Without_Health 0.8132      0.8053 181.6541  3.1150  0.5052
+Without_GDP    0.8122      0.8043 182.3341  2.1933  0.5181
+Analysis of Variance Table
+
+Model 1: Life_Ladder ~ GDP + Social_Support + Freedom + Generosity + Corruption
+Model 2: Life_Ladder ~ GDP + Social_Support + Life_Expectancy + Freedom + 
+    Generosity + Corruption
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1    118 28.063                                  
+2    117 25.200  1    2.8631 13.293 0.0003989 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Analysis of Variance Table
+
+Model 1: Life_Ladder ~ Social_Support + Life_Expectancy + Freedom + Generosity + 
+    Corruption
+Model 2: Life_Ladder ~ GDP + Social_Support + Life_Expectancy + Freedom + 
+    Generosity + Corruption
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1    118 28.217                                  
+2    117 25.200  1    3.0174 14.009 0.0002835 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+            GDP  Social_Support Life_Expectancy         Freedom      Generosity 
+       5.501840        3.119008        3.678652        1.861038        1.412518 
+     Corruption 
+       1.622006 
+Selected model: Full_Model 
+
+Call:
+lm(formula = Life_Ladder ~ GDP + Social_Support + Life_Expectancy + 
+    Freedom + Generosity + Corruption, data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.46977 -0.21026  0.01126  0.27994  1.18574 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      5.48310    0.04168 131.562  < 2e-16 ***
+GDP              0.36738    0.09815   3.743 0.000284 ***
+Social_Support   0.27609    0.07390   3.736 0.000291 ***
+Life_Expectancy  0.29262    0.08026   3.646 0.000399 ***
+Freedom          0.16185    0.05709   2.835 0.005398 ** 
+Generosity       0.08540    0.04973   1.717 0.088615 .  
+Corruption      -0.08981    0.05329  -1.685 0.094609 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4641 on 117 degrees of freedom
+Multiple R-squared:  0.8323,	Adjusted R-squared:  0.8237 
+F-statistic: 96.78 on 6 and 117 DF,  p-value: < 2.2e-16
+
+                   Estimate Std. Error    t value      Pr(>|t|)       2.5 %
+(Intercept)      5.48309593 0.04167695 131.561840 5.595865e-129  5.40055692
+GDP              0.36738386 0.09815404   3.742932  2.835028e-04  0.17299494
+Social_Support   0.27609312 0.07390307   3.735882  2.906883e-04  0.12973197
+Life_Expectancy  0.29262437 0.08025989   3.645960  3.988869e-04  0.13367387
+Freedom          0.16184717 0.05708629   2.835132  5.398303e-03  0.04879077
+Generosity       0.08539554 0.04973374   1.717054  8.861523e-02 -0.01309953
+Corruption      -0.08981325 0.05329425  -1.685233  9.460903e-02 -0.19535973
+                    97.5 %
+(Intercept)     5.56563494
+GDP             0.56177279
+Social_Support  0.42245427
+Life_Expectancy 0.45157487
+Freedom         0.27490357
+Generosity      0.18389060
+Corruption      0.01573323
+            GDP  Social_Support Life_Expectancy         Freedom      Generosity 
+       5.501840        3.119008        3.678652        1.861038        1.412518 
+     Corruption 
+       1.622006 
+           Model   N        R2 Adjusted_R2        F df1 df2          F_p
+value Full_Model 124 0.8322969   0.8236967 96.77689   6 117 5.425006e-43
+                   R2    MSE   RMSE    MAE
+Training       0.8323 0.2032 0.4508 0.3410
+Testing        0.8352 0.1281 0.3579 0.2789
+Test_Baseline -0.1944 0.9286 0.9636 0.8097
+RMSE reduction vs baseline (%): 62.86 
+Loading required package: zoo
+
+Attaching package: ‘zoo’
+
+The following objects are masked from ‘package:base’:
+
+    as.Date, as.Date.numeric
+
+
+	RESET test
+
+data:  final_model
+RESET = 5.4183, df1 = 2, df2 = 115, p-value = 0.005639
+
+
+	Durbin-Watson test
+
+data:  final_model
+DW = 2.0432, p-value = 0.5824
+alternative hypothesis: true autocorrelation is greater than 0
+
+
+	studentized Breusch-Pagan test
+
+data:  final_model
+BP = 2.1197, df = 6, p-value = 0.9084
+
+
+	Shapiro-Wilk normality test
+
+data:  residuals(final_model)
+W = 0.98397, p-value = 0.1502
+
+            GDP  Social_Support Life_Expectancy         Freedom      Generosity 
+           5.50            3.12            3.68            1.86            1.41 
+     Corruption 
+           1.62 
+                  GDP Social_Support Life_Expectancy Freedom Generosity
+GDP              1.00           0.79            0.85    0.38       0.03
+Social_Support   0.79           1.00            0.70    0.48       0.11
+Life_Expectancy  0.85           0.70            1.00    0.39       0.08
+Freedom          0.38           0.48            0.39    1.00       0.45
+Generosity       0.03           0.11            0.08    0.45       1.00
+Corruption      -0.37          -0.25           -0.33   -0.50      -0.40
+                Corruption
+GDP                  -0.37
+Social_Support       -0.25
+Life_Expectancy      -0.33
+Freedom              -0.50
+Generosity           -0.40
+Corruption            1.00
+Largest Cook's distance: 0.204 - Rwanda 
+  118    19   107   129   123 
+0.204 0.117 0.110 0.061 0.055 
+                Squared_term_p RESET_p Adjusted_R2      AIC CV_RMSE
+GDP                     0.0926  0.0130      0.8265 169.2735  0.4911
+Social_Support          0.0114  0.0881      0.8318 165.4357  0.4796
+Life_Expectancy         0.0359  0.0660      0.8288 167.5854  0.4868
+Freedom                 0.6893  0.0053      0.8224 172.1385  0.5038
+Generosity              0.0052  0.0305      0.8338 163.9268  0.4844
+Corruption              0.0459  0.0043      0.8282 168.0314  0.4908
+
+Call:
+lm(formula = Life_Ladder ~ GDP + Social_Support + Life_Expectancy + 
+    Freedom + Generosity + Corruption + I(Social_Support^2), 
+    data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.39727 -0.21321  0.00452  0.24915  1.03826 
+
+Coefficients:
+                    Estimate Std. Error t value Pr(>|t|)    
+(Intercept)          5.38563    0.05562  96.824  < 2e-16 ***
+GDP                  0.32928    0.09702   3.394 0.000943 ***
+Social_Support       0.41149    0.08935   4.605 1.06e-05 ***
+Life_Expectancy      0.28063    0.07854   3.573 0.000515 ***
+Freedom              0.14196    0.05630   2.522 0.013037 *  
+Generosity           0.08564    0.04858   1.763 0.080554 .  
+Corruption          -0.06509    0.05294  -1.229 0.221387    
+I(Social_Support^2)  0.09825    0.03821   2.571 0.011390 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4533 on 116 degrees of freedom
+Multiple R-squared:  0.8413,	Adjusted R-squared:  0.8318 
+F-statistic: 87.88 on 7 and 116 DF,  p-value: < 2.2e-16
+
+                    Estimate Std. Error t value Pr(>|t|)   2.5 % 97.5 %
+(Intercept)           5.3856     0.0556 96.8241   0.0000  5.2755 5.4958
+GDP                   0.3293     0.0970  3.3940   0.0009  0.1371 0.5214
+Social_Support        0.4115     0.0894  4.6052   0.0000  0.2345 0.5885
+Life_Expectancy       0.2806     0.0785  3.5731   0.0005  0.1251 0.4362
+Freedom               0.1420     0.0563  2.5217   0.0130  0.0305 0.2535
+Generosity            0.0856     0.0486  1.7629   0.0806 -0.0106 0.1819
+Corruption           -0.0651     0.0529 -1.2295   0.2214 -0.1699 0.0398
+I(Social_Support^2)   0.0983     0.0382  2.5715   0.0114  0.0226 0.1739
+
+	RESET test
+
+data:  refined_model
+RESET = 2.482, df1 = 2, df2 = 114, p-value = 0.08808
+
+
+	studentized Breusch-Pagan test
+
+data:  refined_model
+BP = 3.2435, df = 7, p-value = 0.8616
+
+
+	Shapiro-Wilk normality test
+
+data:  residuals(refined_model)
+W = 0.97779, p-value = 0.03861
+
+
+	Durbin-Watson test
+
+data:  refined_model
+DW = 2.02, p-value = 0.5245
+alternative hypothesis: true autocorrelation is greater than 0
+
+                               Model Adjusted_R2   AIC CV_RMSE  RESET_p
+1             Initial (6 predictors)      0.8237 170.3  0.4934 0.005639
+2 Refined (+ Social support squared)      0.8318 165.4  0.4796 0.088079
+  Test_RMSE Test_R2
+1    0.3579  0.8352
+2    0.3530  0.8398
+Refined model F( 7 , 116 ) = 87.88 
+
+All scripts finished. Outputs are in: /tmp/ztest2/World_Happiness_Phase2_Code/output 
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Asia/Kuala_Lumpur
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] lmtest_0.9-40   zoo_1.8-12      car_3.1-2       carData_3.0-5  
+ [5] lubridate_1.9.3 forcats_1.0.0   stringr_1.5.1   dplyr_1.1.4    
+ [9] purrr_1.0.2     readr_2.1.5     tidyr_1.3.1     tibble_3.2.1   
+[13] ggplot2_3.4.4   tidyverse_2.0.0
+
+loaded via a namespace (and not attached):
+ [1] utf8_1.2.4        generics_0.1.3    stringi_1.8.3     lattice_0.22-5   
+ [5] hms_1.1.3         magrittr_2.0.3    grid_4.3.3        timechange_0.3.0 
+ [9] Matrix_1.6-5      mgcv_1.9-1        fansi_1.0.5       scales_1.3.0     
+[13] textshaping_0.3.7 abind_1.4-5       cli_3.6.2         rlang_1.1.3      
+[17] crayon_1.5.2      bit64_4.0.5       munsell_0.5.0     splines_4.3.3    
+[21] withr_2.5.0       tools_4.3.3       parallel_4.3.3    tzdb_0.4.0       
+[25] colorspace_2.1-0  vctrs_0.6.5       R6_2.5.1          lifecycle_1.0.4  
+[29] bit_4.0.5         vroom_1.6.5       ragg_1.2.7        pkgconfig_2.0.3  
+[33] pillar_1.9.0      gtable_0.3.4      glue_1.7.0        systemfonts_1.0.5
+[37] tidyselect_1.2.0  farver_2.1.1      nlme_3.1-164      labeling_0.4.3   
+[41] compiler_4.3.3   

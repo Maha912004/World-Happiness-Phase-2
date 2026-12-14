@@ -1,0 +1,4 @@
+"Test","H0","Ha","Statistic","df","p_value","Effect_Size","Decision"
+"Welch independent t-test","Mean Life Ladder is equal for higher- and lower-income country-years","Mean Life Ladder differs between income groups","t = -36.049","1696","< .001","d = 1.726","Reject H0"
+"One-way ANOVA","Mean Life Ladder is equal across 2005-2010, 2011-2015 and 2016-2020","At least one period mean differs","F = 3.391","2, 1741","0.034","eta2 = 0.0039","Reject H0"
+"Chi-square test of independence","Happiness level and social support level are independent","Happiness level and social support level are associated","X2 = 615.422","1","< .001","V = 0.594","Reject H0"
